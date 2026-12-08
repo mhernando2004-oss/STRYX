@@ -1,0 +1,26 @@
+{
+  "name": "stryx",
+  "version": "1.0.0",
+  "description": "STRYX: shooter táctico 5v5 de navegador",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js && wrangler dev",
+    "deploy": "node build.js && wrangler deploy",
+    "deploy:pages": "node build.js && wrangler pages deploy dist --project-name stryx",
+    "test:online": "node test/online_srv.js",
+    "test:flujo": "node test/flow.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "three": "^0.128.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.170.0"
+  },
+  "private": true
+}

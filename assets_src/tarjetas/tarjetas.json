@@ -1,0 +1,140 @@
+[
+  {
+    "id": "base",
+    "nombre": "Recluta",
+    "imagen": "assets/tarjetas/base.webp",
+    "rareza": "común",
+    "foco": [
+      0.5,
+      0.42
+    ],
+    "nivel": 1,
+    "cita": "Todos empiezan aquí"
+  },
+  {
+    "id": "circuito",
+    "nombre": "Circuito",
+    "imagen": "assets/tarjetas/circuito.webp",
+    "rareza": "común",
+    "foco": [
+      0.5,
+      0.44
+    ],
+    "nivel": 3
+  },
+  {
+    "id": "marea",
+    "nombre": "Marea alta",
+    "imagen": "assets/tarjetas/marea.webp",
+    "rareza": "rara",
+    "foco": [
+      0.5,
+      0.36
+    ],
+    "nivel": 5,
+    "cita": "La ola no avisa"
+  },
+  {
+    "id": "cumbre",
+    "nombre": "Cumbre",
+    "imagen": "assets/tarjetas/cumbre.webp",
+    "rareza": "rara",
+    "foco": [
+      0.5,
+      0.42
+    ],
+    "nivel": 8
+  },
+  {
+    "id": "ceniza",
+    "nombre": "Ceniza",
+    "imagen": "assets/tarjetas/ceniza.webp",
+    "rareza": "rara",
+    "foco": [
+      0.5,
+      0.4
+    ],
+    "precio": 300
+  },
+  {
+    "id": "cobalto",
+    "nombre": "Muro de cobalto",
+    "imagen": "assets/tarjetas/cobalto.webp",
+    "rareza": "rara",
+    "foco": [
+      0.5,
+      0.45
+    ],
+    "precio": 300,
+    "cita": "Por aquí no se pasa"
+  },
+  {
+    "id": "neokaigan",
+    "nombre": "Neo-Kaigan",
+    "imagen": "assets/tarjetas/neokaigan.webp",
+    "rareza": "épica",
+    "foco": [
+      0.5,
+      0.5
+    ],
+    "precio": 450,
+    "cita": "La ciudad nunca duerme"
+  },
+  {
+    "id": "lince",
+    "nombre": "Ojo de lince",
+    "imagen": "assets/tarjetas/lince.webp",
+    "rareza": "épica",
+    "foco": [
+      0.5,
+      0.42
+    ],
+    "nivel": 15
+  },
+  {
+    "id": "halo",
+    "nombre": "Segundo aliento",
+    "imagen": "assets/tarjetas/halo.webp",
+    "rareza": "épica",
+    "foco": [
+      0.5,
+      0.38
+    ],
+    "precio": 450
+  },
+  {
+    "id": "ascua",
+    "nombre": "Ascua",
+    "imagen": "assets/tarjetas/ascua.webp",
+    "rareza": "épica",
+    "foco": [
+      0.5,
+      0.52
+    ],
+    "nivel": 20
+  },
+  {
+    "id": "nucleo",
+    "nombre": "Núcleo",
+    "imagen": "assets/tarjetas/nucleo.webp",
+    "rareza": "legendaria",
+    "foco": [
+      0.5,
+      0.43
+    ],
+    "rango": 3,
+    "cita": "Energía pura"
+  },
+  {
+    "id": "tormenta",
+    "nombre": "Tormenta",
+    "imagen": "assets/tarjetas/tormenta.webp",
+    "rareza": "legendaria",
+    "foco": [
+      0.52,
+      0.38
+    ],
+    "precio": 650,
+    "cita": "Cuando cae el rayo, ya es tarde"
+  }
+]

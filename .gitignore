@@ -1,0 +1,6 @@
+# dependencias instaladas con npm (three.js sí está en el repositorio porque el build lo incluye)
+node_modules/*
+!node_modules/three/
+!node_modules/.package-lock.json
+# carpeta temporal de wrangler (servidor local)
+.wrangler/

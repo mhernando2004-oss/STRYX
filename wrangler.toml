@@ -1,0 +1,30 @@
+# STRYX · servidor multijugador en Cloudflare (Worker + Durable Objects)
+# Despliegue: ver DEPLOY.md  →  npx wrangler deploy
+name = "stryx"
+main = "server/worker.js"
+compatibility_date = "2026-10-01"
+
+# El propio Worker sirve también el juego (carpeta dist): un solo despliegue, mismo dominio, sin configurar nada más.
+# Si prefieres el juego en Cloudflare Pages y aquí solo el servidor, borra este bloque (ver DEPLOY.md, opción B).
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+# estas rutas las responde el Worker aunque exista un archivo con ese nombre (servidor.json dice al juego dónde conectarse)
+run_worker_first = ["/servidor.json", "/ws", "/estado"]
+
+# Un Durable Object para el vestíbulo (quién está conectado, grupos, chat) y uno por cada partida en grupo
+[[durable_objects.bindings]]
+name = "VESTIBULO"
+class_name = "Vestibulo"
+
+[[durable_objects.bindings]]
+name = "PARTIDA"
+class_name = "Partida"
+
+# Durable Objects con SQLite: son los que entran en el plan gratuito de Workers
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Vestibulo", "Partida"]
+
+[observability]
+enabled = true
